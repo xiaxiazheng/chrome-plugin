@@ -1,0 +1,27 @@
+{
+  "name": "chrmoe-plugin",
+  "description": "写着玩的插件嘿嘿",
+  "version": "1.0",
+  "manifest_version": 3,
+  "action": {
+    "default_popup": "./dist/index.html",
+    "default_icon": "./assets/default_icon.png"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "dist/static/js/*.js",
+        "dist/static/css/*.css"
+      ],
+      "matches": [
+        "<all_urls>"
+      ]
+    }
+  ],
+  "icons": {
+    "16": "./assets/default_icon.png",
+    "32": "./assets/default_icon.png",
+    "48": "./assets/default_icon.png",
+    "128": "./assets/default_icon.png"
+  }
+}
